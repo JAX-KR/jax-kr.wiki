@@ -26,5 +26,5 @@
 
 ## .ipynb -> .md 변환
 
-아래 링크 참고
+링크 참고
 (https://cheris8.github.io/etc/MD-Jupyter-to-Markdown/)[https://cheris8.github.io/etc/MD-Jupyter-to-Markdown/]
