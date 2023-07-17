@@ -22,3 +22,9 @@
     ├── index.rst
     └── requirements.txt
 ```
+이 중 업로드는 `docs/source/`에 있는 파일들만 사용한다.
+
+## .ipynb -> .md 변환
+
+아래 링크 참고
+(https://cheris8.github.io/etc/MD-Jupyter-to-Markdown/)[https://cheris8.github.io/etc/MD-Jupyter-to-Markdown/]
