@@ -68,6 +68,8 @@ Tutorial: JAX 101
    Stateful_Computations_in_JAX.md
 ```
 
+## 카테고리 등록
+
 준비가 완료되면 `docs/source/index.rst`에 `docs/source/JAX101/index.rst` 파일을 등록해준다.
 
 ```
@@ -77,6 +79,8 @@ Tutorial: JAX 101
 
    JAX101/index
 ```
+
+## push
 
 이제 github에 push해주면 자동으로 readthedocs에 올라간다.(업데이트 소요 시간 몇 분 걸림)
 
