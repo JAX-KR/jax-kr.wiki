@@ -99,7 +99,7 @@ h1으로 넣어주면 readthedocs 사이트에서 왼쪽 목차+페이지 제목
 <a href="https://colab.research.google.com/github/google/jax/blob/main/docs/jax-101/06-parallelism.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"/></a>
 ```
 
-아래와 같이 마크다운 이미지 삽입 방식으로 넣으시면 readthedocs 빌드시 오류가 발생한다.
+아래와 같이 마크다운 링크 삽입 방식으로 넣으시면 readthedocs 빌드시 오류가 발생한다.
 ```md
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google/flax/blob/main/docs/notebooks/full_eval.ipynb)  
 ```
