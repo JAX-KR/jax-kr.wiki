@@ -84,3 +84,23 @@ Tutorial: JAX 101
 
 이제 github에 push해주면 자동으로 readthedocs에 올라간다.(업데이트 소요 시간 몇 분 걸림)
 
+
+
+## 지켜야하는 규칙
+
+### 제목
+
+제목은 .md 파일의 최상단에 넣어줘야한다.
+h1으로 넣어주면 readthedocs 사이트에서 왼쪽 목차+페이지 제목으로 사용된다.
+
+### colab 아이콘
+형식은 아래와 같이 html 형식으로 작성해줘야한다.
+```md
+<a href="https://colab.research.google.com/github/google/jax/blob/main/docs/jax-101/06-parallelism.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"/></a>
+```
+
+아래와 같이 마크다운 이미지 삽입 방식으로 넣으시면 readthedocs 빌드시 오류가 발생한다.
+```md
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google/flax/blob/main/docs/notebooks/full_eval.ipynb)  
+```
+
