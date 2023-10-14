@@ -104,3 +104,5 @@ h1으로 넣어주면 readthedocs 사이트에서 왼쪽 목차+페이지 제목
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google/flax/blob/main/docs/notebooks/full_eval.ipynb)  
 ```
 
+### 줄긋기 관련 오류
+md에서 자주 사용하는 "---"으로 구분하는 선을 만들게 되면 현재 readthedocs에 반영할 때 에러가 발생하고 있습니다. 그렇기에 구분하는 선을 사용하면 안됩니다!
